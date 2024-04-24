@@ -1,10 +1,10 @@
 # Game Overview
 ### o Overview:
 Title: Nailed It! 
-Platform: PC/Scaffolding
-	* Genre: Platformer
-	* Rating: T (for OSHA violations)
-	* Target Market: 13+ and hammer enjoyers
+Platform: * PC/Scaffolding
+* 	 Genre: Platformer
+* 	 Rating: T (for OSHA violations)
+* 	 Target Market: 13+ and hammer enjoyers
 o High Concept: game vision and x-statement
 
 Game Features – Alt + Ctrl
