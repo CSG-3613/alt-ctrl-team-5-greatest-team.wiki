@@ -8,6 +8,7 @@ Title: Nailed It!
 o High Concept: game vision and x-statement
 
 ### Game Features – Alt + Ctrl
+The alternative control that we went for is a hammer with a D-pad connected to it. The hammer will be used to to jump in the game depending on hard you hit a censor. The joystick will be used to change lane that you are running in 
 o Highlight the Alt+Ctrl feature 
 What is it 
 How will it work 
