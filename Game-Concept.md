@@ -7,17 +7,17 @@ Platform: PC/Scaffolding
 * 	 Target Market: 13+ and hammer enjoyers
 o High Concept: game vision and x-statement
 
-Game Features – Alt + Ctrl
+### Game Features – Alt + Ctrl
 o Highlight the Alt+Ctrl feature 
 What is it 
 How will it work 
 What game mechanic is it implementing
 
-Game Objective:
+### Game Objective:
 o What is the main game objective (limit the amount of objectives with this simple game.)
 o Player’s Role
 
-Player Experience
+### Player Experience
 o What is the overall tone of the game
 o Look and feel (provide some reference images, keep it simple)
 o What is the narrative
