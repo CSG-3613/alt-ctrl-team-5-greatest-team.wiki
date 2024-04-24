@@ -1,4 +1,4 @@
-Game Overview:
+### Game Overview:
 o Overview:
 Title: Nailed It! 
 Platform: PC/Scaffolding
