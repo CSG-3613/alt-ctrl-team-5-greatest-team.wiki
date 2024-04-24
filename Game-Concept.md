@@ -1,5 +1,5 @@
 ### Game Overview:
-## # o Overview:
+## o Overview:
 Title: Nailed It! 
 Platform: PC/Scaffolding
 	Genre: Platformer
