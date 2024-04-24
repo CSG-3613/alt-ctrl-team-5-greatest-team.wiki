@@ -1,6 +1,6 @@
 # Game Overview
 ### o Overview:
-## Title: Nailed It! 
+Title: Nailed It! 
 ## Platform: PC/Scaffolding
 	Genre: Platformer
 	Rating: T (for OSHA violations)
